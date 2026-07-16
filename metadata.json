@@ -1,0 +1,6 @@
+{
+  "name": "CyberShield AI",
+  "description": "An interactive, production-ready Clean Architecture visualizer and directory tree for CyberShield AI, a fraud detection platform correlating cybersecurity telemetry with financial transaction behavior.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
